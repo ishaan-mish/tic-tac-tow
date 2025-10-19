@@ -1,0 +1,26 @@
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# System files
+desktop.ini
+
+# Node-related (if you ever test with npm or live-server)
+node_modules/
+dist/
+build/
+
+# Cache
+.cache/
+*.cache
